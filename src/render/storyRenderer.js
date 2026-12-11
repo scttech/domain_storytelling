@@ -16,7 +16,7 @@ export function wrapText(text, max = NOTE_CHARS) {
   return lines;
 }
 
-// A carried work object gets an icon beside its arrow unless the story says `arrow-icons off`.
+// A carried work object gets an icon beside its arrow only if the story says `arrow-icons on`.
 const showsIcon = (step, model) => !!step.carried && model.options.arrowIcons;
 
 const norm = (x, y) => { const l = Math.hypot(x, y) || 1; return [x / l, y / l]; };

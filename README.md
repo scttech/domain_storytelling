@@ -1,4 +1,6 @@
-# Domain Storytelling
+<h1 align="center">
+  <img src="assets/domain_storytelling_logo.png" alt="Domain Storytelling" width="420">
+</h1>
 
 A browser-based editor for [Domain Storytelling](https://domainstorytelling.org) diagrams. You write the story as plain text; the diagram is drawn live and can be rearranged by dragging. Built with: HTML5, CSS, ES modules and D3.js, with **no build step, no npm, and every third-party library vendored**.
 

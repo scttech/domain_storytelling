@@ -100,13 +100,13 @@ Use a `note` to annotate one spot on the diagram; use these blocks for statement
 
 ## Display options
 
-By default the work object of a sentence is drawn as an icon beside its arrow. If that feels cluttered, turn the icons off; the object then appears as italic text on the arrow instead (`orders Pizza`).
+By default the work object of a sentence appears as italic text on its arrow (`orders Pizza`). To draw it as an icon beside the arrow instead, turn the icons on.
 
 ```
-arrow-icons off
+arrow-icons on
 ```
 
-Use `arrow-icons on` (the default) to bring them back. The line can go anywhere in the story. Actors and standalone objects keep their icons either way.
+Use `arrow-icons off` (the default) to hide them again. The line can go anywhere in the story. Actors and standalone objects keep their icons either way.
 
 ## Layout
 

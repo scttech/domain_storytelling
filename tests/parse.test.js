@@ -134,9 +134,9 @@ test('block keywords are case-insensitive and ignore comments inside', (assert) 
 
 QUnit.module('parse: options');
 
-test('arrow-icons defaults on and can be switched', (assert) => {
-  assert.true(parse(BASE).options.arrowIcons);
-  assert.false(parse(`${BASE}arrow-icons off`).options.arrowIcons);
-  assert.true(parse(`arrow-icons OFF\narrow-icons on`).options.arrowIcons);
+test('arrow-icons defaults off and can be switched', (assert) => {
+  assert.false(parse(BASE).options.arrowIcons);
+  assert.true(parse(`${BASE}arrow-icons on`).options.arrowIcons);
+  assert.false(parse(`arrow-icons ON\narrow-icons off`).options.arrowIcons);
   assert.equal(parse('arrow-icons maybe').errors.length, 1);
 });

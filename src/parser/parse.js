@@ -110,7 +110,7 @@ function parseSentence(raw, lineNo, model, names, state) {
 export function parse(source) {
   const model = {
     title: '', nodes: [], nodeMap: new Map(), notes: [], groups: [], steps: [], assumptions: [], comments: [], errors: [],
-    options: { arrowIcons: true },
+    options: { arrowIcons: false },
   };
   const lines = String(source ?? '').split(/\r?\n/);
   const sentences = [];

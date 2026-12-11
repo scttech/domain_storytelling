@@ -24,7 +24,7 @@ object Pizza [pizza]
       {
         title: 'The first sentence',
         body: `<p>Each sentence is one <strong>activity</strong>. It reads like English: <em>who</em> does <em>what</em> with which work object, and to <em>whom</em>.</p>
-          <p><code>Customer orders Pizza from Cashier</code> draws an arrow from Customer to Cashier. The Pizza icon rides on the arrow because it is what the activity is about. The badge shows the step number.</p>`,
+          <p><code>Customer orders Pizza from Cashier</code> draws an arrow from Customer to Cashier. Pizza rides on the arrow because it is what the activity is about (add the line <code>arrow-icons on</code> to show it as an icon). The badge shows the step number.</p>`,
         task: 'Change the verb to <code>asks for</code>.',
         highlight: '#editor',
         text: `title Ordering a Pizza
